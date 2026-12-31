@@ -1,0 +1,6 @@
+-- Durée moyenne du sommeil au format "h h mm" (Power BI)
+Durée moyenne sommeil =
+    FORMAT(
+        AVERAGE(Sleep_health_and_lifestyle_dataset[Sleep Duration]) / 24,
+        "h"" h ""mm"
+    )
